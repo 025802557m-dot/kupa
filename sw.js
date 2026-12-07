@@ -5,8 +5,8 @@
 //   the browser's own rule still applies: once every window of the old version is closed, the next opening uses the new one.
 // - Never touches IndexedDB: the family's data is not in these caches and is never read or deleted here.
 /* eslint-disable no-restricted-globals */
-const VERSION = "1.0.0";
-const BUILD = "2b25ba7db6c1";
+const VERSION = "1.1.0";
+const BUILD = "ed5970225485";
 const PREFIX = 'kupa-';
 const CACHE = `${PREFIX}${VERSION}-${BUILD}`;
 const PRECACHE = ["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-512-maskable.png","icons/apple-touch-icon.png"];
